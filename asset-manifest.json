@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/cubegenerator/static/css/main.6e87257f.css",
-    "main.js": "/cubegenerator/static/js/main.6d4bcb2f.js",
+    "main.css": "/cubegenerator/static/css/main.01271004.css",
+    "main.js": "/cubegenerator/static/js/main.0b973e21.js",
     "static/js/453.7ba9f1b5.chunk.js": "/cubegenerator/static/js/453.7ba9f1b5.chunk.js",
     "index.html": "/cubegenerator/index.html",
-    "main.6e87257f.css.map": "/cubegenerator/static/css/main.6e87257f.css.map",
-    "main.6d4bcb2f.js.map": "/cubegenerator/static/js/main.6d4bcb2f.js.map",
+    "main.01271004.css.map": "/cubegenerator/static/css/main.01271004.css.map",
+    "main.0b973e21.js.map": "/cubegenerator/static/js/main.0b973e21.js.map",
     "453.7ba9f1b5.chunk.js.map": "/cubegenerator/static/js/453.7ba9f1b5.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.6e87257f.css",
-    "static/js/main.6d4bcb2f.js"
+    "static/css/main.01271004.css",
+    "static/js/main.0b973e21.js"
   ]
 }
